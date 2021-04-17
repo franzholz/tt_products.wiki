@@ -219,22 +219,24 @@ Use the tt_products upgrade scripts in the Install Tool if necessary. Before TYP
 Since TYPO3 9.5 the speaking urls are implemented by the Routing Enhancer. In former versions the extension realurl has been used in most cases.
 
 
-Configure the slug extension:<syntaxhighlight lang="typoscript">
+Configure the slug extension:
+
 # Module configuration for extension slug
-module.tx_slug {
-    settings{
-        additionalTables{
-           tt_products {
-                label = Products
-                slugField = slug
-                titleField = title
-                icon = EXT:tt_products/res/icons/table/tt_products.gif
+    module.tx_slug {
+        settings{
+            additionalTables{
+            tt_products {
+                    label = Products
+                    slugField = slug
+                    titleField = title
+                    icon = EXT:tt_products/res/icons/table/tt_products.gif
+                }
             }
         }
     }
-}
 
-</syntaxhighlight>example Yaml file for the routing enhancer with tt_products support:
+
+example Yaml file for the routing enhancer with tt_products support:
 
 [https://github.com/franzholz/tt_products/blob/master/Resources/Example/config.yaml  routing enhancer for tt_products]]
 

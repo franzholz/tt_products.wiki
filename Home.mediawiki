@@ -88,12 +88,6 @@ The following extensions can be combined with tt_products to get more features.
 *voucher to deal with voucher codes
 *(given up) myDashboard for several lists: a most recent order list, newest products, out of stock, few on stock
 
-= Patches for TYPO3 6.2 =
-
-Unfortunately TYPO3 6.2 introduces bugs and misses some features. You should apply these patches from forge.typo3.org:
-*#63047 TreeView with non pages isInWebMount wrong parameter because of Bugfix #18797
-*https://review.typo3.org/#/c/38917/
-
 = Wanted  =
 
 You are welcome to join the team to implement your features of tt_products. (see the tt_products news list. If you have already a working shop and want to be sure that it will remain compatible to future versions of TYPO3, help us to achieve this: Give us a full copy of your TYPO3 tt_products implementation. This is necessary to test it during the development process. 
@@ -311,12 +305,3 @@ If you use the Fluid Styled Contents and want to insert a tt_products record as 
   styles.content.shortcut.tables := addToList(tt_products)
 
 
-= Code  =
-
-How shall the code be improved in the future? Please send me your recommendations. You can also put a link to a patch file here which you want to be added to the code. Please also add an info to which version in svn you have written your patch. 
-
-*The function headers shall be completed.
-
---[[User:Franzholz|Franz Holzinger]] 09:20, 12 October 2008 (CEST) 
-
-<br> 

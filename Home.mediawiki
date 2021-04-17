@@ -5,9 +5,9 @@ This page serves as a central point to discuss the addons and corrections to tt_
 The extension tt_products is Open Source. Every programmer is invited to contribute his piece of code to the shop extension or to a separate extension with additional features which is based on hooks of tt_products.
 Nobody should create or use a fork.
 
-You can get the latest version of tt_products and a much improved mbi_products_categories extensions including hooks for mm-categories in the shop of [https://ttproducts.de ttproducts.de]. This sponsoring is needed to get the bugs fixed, questions answered and new features implemented and well tested. This development work cannot continue without regularly received payments. This is a fundraising where the contributors and sponsors will get the code in advance. The currently developed extension code will be published on the TYPO3 TER under GPL as free after some years of funds collection.
+You can get the latest version of tt_products and a PayPal extension in the shop of [https://ttproducts.de ttproducts.de]. This sponsoring is needed to get the bugs fixed, questions answered and new features implemented and well tested. This development work cannot continue without regularly received payments. This is a fundraising where the contributors and sponsors will get the code in advance. The currently developed extension code will be published on the TYPO3 TER under GPL as free after some years of funds collection.
 
-Info sites: <br> [http://ttproducts.de German tt_products.de site] <br> [[Tt products tutorial|tt products Tutorial]] 
+Info sites: <br> [https://ttproducts.de German tt_products.de site] <br> [[Tt products tutorial|tt products Tutorial]] 
 
 Books: <br> [http://www.fosdoc.de/downloads/OSP_typo3webshop.pdf Der TYPO3-Webshop]
 <br> [https://www.packtpub.com/design-build-feature-rich-online-store-using-typo3-4-2-e-commerce/book TYPO3 4.2 E-Commerce] 
@@ -18,6 +18,8 @@ Video: [http://www.youtube.com/watch?v=IQFDvgVJDXA adding & editing products wit
 [[User:Franzholz|Franz Holzinger]] is the maintainer of <extension>tt_products</extension> since version 2.0.0.
 
 = News  =
+17th April 2021: new version 2.9.17 of tt_products in TER
+
 19th December 2018: TYPO3 >= 8.7.21, >= 7.6.32 and >= 6.2.40: 
 You must set '''$GLOBALS['TYPO3_CONF_VARS']['FE']['enableRecordRegistration']=true''' in the Install Tool or in the file LocalConfiguration.php .
 
@@ -197,3 +199,124 @@ and load it in the main class class.tx_ttproducts_pi1 using '''require_once'''.
 === getItemMarkerArray  ===
 
 You can use the hook at function getItemMarkerArray in model/class.tx_ttproducts_article_base.php to add markers on a product/article base. 
+
+= Migration to TYPO3 9.5 =
+
+== Speaking Url ==
+
+If you have formerly used realurl and want to keep the already existing links, then you can migrate the speaking urls by this method. Just execute this SQL:
+
+    SELECT CONCAT('UPDATE tt_products SET slug = "',value_alias,'" WHERE uid = ',tt_products.uid,';'), tt_products.uid, slug, value_alias FROM tt_products,tx_realurl_uniqalias WHERE tx_realurl_uniqalias.tablename = 'tt_products' AND tx_realurl_uniqalias.expire=0 AND tt_products.uid = tx_realurl_uniqalias.value_id
+
+Or here is an alternative php script:
+[[File:Migration-Routing-Enhancer.odt|thumb|PHP script which migrates from realurl to routing enhancer slug field]]
+
+
+== Upgrade scripts ==
+
+Use the tt_products upgrade scripts in the Install Tool if necessary. Before TYPO3 9 you must do everything by yourself using phpMyAdmin or another database tool. 
+
+# Upgrade the products to articles relations if you change the articleMode from 0 to 1 or 2 in the Extension Manager. useArticles must be changed too.
+# If you use the graduated tables then you must once change the renamed fields of table tt_products_mm_graduated_price. Rename product_uid into uid_local, rename graduated_price_uid into uid_foreign, rename productsort into sorting, rename graduatedsort into sorting_foreign
+# The order to product relation fields of table sys_products_orders_mm_tt_products have been changed. Rename sys_products_orders_uid into uid_local, rename tt_products_uid into uid_foreign .
+
+= Speaking Url =
+
+Since TYPO3 9.5 the speaking urls are implemented by the Routing Enhancer. In former versions the extension realurl has been used in most cases.
+
+
+Configure the slug extension:<syntaxhighlight lang="typoscript">
+# Module configuration for extension slug
+module.tx_slug {
+    settings{
+        additionalTables{
+           tt_products {
+                label = Products
+                slugField = slug
+                titleField = title
+                icon = EXT:tt_products/res/icons/table/tt_products.gif
+            }
+        }
+    }
+}
+
+</syntaxhighlight>example Yaml file for the routing enhancer with tt_products support:
+
+[[File:Yaml ttproducts.odt|thumb|routing enhancer for tt_products]]
+
+
+= Wishlist  =
+
+== newly implemented  ==
+
+*credit card payment via Paypal: Paypal extension can be used together with the Payment Library and tt_products
+
+== Add your wishes here  ==
+
+what should be implemented in the next step. 
+* integration with other backend shop data, for example stock, shipping services like Hermes, CRM
+* using rg_slideshow for product pictures would be nice 
+*it would be nice if it was possibly to select autorotation of highlights and offers. I.e. two 'offers' or 'highlights' displayed on the front page  each time the page is updated, the next (or random) two 'offers'/'highlights' are displayed. I know 'ke_showproducts' have this feature, but it do not allow you to use al the fields of tt_products (only 'image' and 'title').
+
+* XML product feeds, to import products from supplier XML DB. 
+
+*category support by page. Select category when you create an article or product and save all products and acticles in one sysfolder. Create new page, insert shop, selct list, chose category that is to be displayed, or select all
+
+*it would be nice if multiple price discount percentage user groups could be added. Ie. admin adds a user COMPANY 3 to user group 1 and this user group has 10% off price (configureable) and prices are automatically cut off 10% when he logs in, or even better - under the price his discount is displayed as: Your discount: 10%. Then, 10% is deducted from total in his basket or total sum. This way it could enable nice reseller purchasements or wholesale. It would be absolutely GREAT if additionally products or products groups could have different discount rates. Ie. Prod group 1 for user group 1 discount: 8%.
+
+*Always check if the amount of products is on the stock before making an order possible.
+
+*Shop Search
+
+* Mini Basket
+
+*Create a price value where shipping costs nothing
+
+*Ratings&nbsp;: rate popularity of the product
+
+*opinions/feedback left by others(registered users) who used the product.
+
+*Possibilitie to have a Main product and from there a link to accessoires which you also can buy if you want.
+
+*Backend module for order processing, product and user administration
+
+*Possibility to use 4 decimals (0,0231) for wholesale items.
+
+*Possibility to sell downloadable items, e.g. pictures or software.
+
+*display error message for wrong entries on the entry page
+
+*make TMENU usable with the products sysfolder
+
+*possibility to save automatically if the customer is male or female.
+
+*More options when showing the variants in single view ex. use radio buttons instead of droplist; show variant price next to option. ex. SIZE - PRICE
+
+*would be nice to have this module using Flex and Templavoila, instead of traditional TS templating
+
+*Resize images to a exact size (ex: 150px x 120px) even if they are horizontal or vertical sized
+
+= Implemented Shops  =
+
+Here you can enter the URLs of the shops you have implemented with tt_products.<br>Please, keep the alphabetical sorting by the URLs.
+
+<br>
+[http://www.fernwege.de/einkauf/digitale-karten/index.html, Minishop modified list/put in basket]<br>[https://www.goldene-zeiten.info Goldene Zeiten Juweliere]<br>[http://www.kramski-putter.com, KRAMSKI Putter Golfausrüstung]<br> [http://www.lignoplant.com LignoPlant - Der Pflanzgutshop von Lignovis]<br>[http://www.nutcracker-house.com Traditionelle Weihnachtskunst aus dem Erzgebirge]<br> [http://www.qualitaetsstruempfe.de qualitaetsstruempfe.de]<br>
+[http://www.schimonski.de/ Schimonski's Kulturkaufhaus]<br> [http://www.sonnenschutzfolien-shop.de/ Shop für Sonnenschutzfolien]<br> [https://www.schmuckmuschel.de Silkes Schmuckmuschel]<br>[http://www.ttproducts.de tt_products shop]<br>  [http://www.weiblen.de/ Shop für den Orgelbau]<br>
+
+= TYPO3 Solutions =
+== The records are not shown ==
+If you use the Fluid Styled Contents and want to insert a tt_products record as a content element by "Insert records [shortcut]", then you must put this into the constants:
+
+  styles.content.shortcut.tables := addToList(tt_products)
+
+
+= Code  =
+
+How shall the code be improved in the future? Please send me your recommendations. You can also put a link to a patch file here which you want to be added to the code. Please also add an info to which version in svn you have written your patch. 
+
+*The function headers shall be completed.
+
+--[[User:Franzholz|Franz Holzinger]] 09:20, 12 October 2008 (CEST) 
+
+<br> 

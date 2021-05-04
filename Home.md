@@ -1,0 +1,1 @@
+Choose a menu entry from the right side.

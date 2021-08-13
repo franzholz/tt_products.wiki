@@ -5,7 +5,7 @@ This is step by step tutorial on running simple shop with [[Tt products]] [[Exte
 Follow these steps: 
 
 *[[Install extension]] tt_products. 
-*On the server find the file <code>&lt;[[Extensions directory]]&gt;/tt_products/template/products_template.tmpl</code> and copy it to <code>[[Fileadmin directory|fileadmin]]/products_template.tmpl</code> file. 
+*On the server find the file <code><[[Extensions directory]]>/tt_products/template/products_template.tmpl</code> and copy it to <code>[[Fileadmin directory|fileadmin]]/products_template.tmpl</code> file. 
 *[[Create new page]] with name ''Online shop''. 
 *[[Create an extension template]] for the page ''Online shop'' and put line <code>plugin.tt_products.file.templateFile = fileadmin/products_template.tmpl</code> to its constants and [[Include static (from extensions)|include static template]] ''Shop system Old style (tt_products)'' to this new template. 
 *[[Insert plugin]] ''Products'' to ''Online shop'' and select Product: list to display. (Insert content element - plugin...) 

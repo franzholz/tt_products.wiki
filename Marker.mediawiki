@@ -68,6 +68,10 @@ Hint: There exists no marker ###FORM_URL_SINGLE### based on pidItemDisplay. This
 
 == Item Single Markers ==
 
+Pay attention that the following markers only work inside of a SINGLE view subpart. For example between the 
+&lt;<nowiki>!-- ###ITEM_SINGLE### --</nowiki>&gt;
+subpart marker borders.
+
 === Product ===
  ###PRODUCT_<fieldname>###
 <fieldname> is the name of the database table field in capital letters.

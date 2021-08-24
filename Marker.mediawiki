@@ -78,7 +78,7 @@ subpart marker borders.
 see image, price
 
 Use this marker scheme also for articles "ARTICLE", categories "CATEGORY", front end users "FEUSER" and orders "ORDER".
-Open the file ext_tables.sql of tt_products to see all the field names which correspond to a marker. You get the meanings of each field if you open the record from the backend module LIST menu of TYPO3.
+Open the file ext_tables.sql of tt_products to see all the field names which correspond to their markers. You get the meanings of each field if you open the record from the backend module LIST menu of TYPO3.
 
 E.g.
 <nowiki>###ARTICLE_TITLE###</nowiki>
@@ -88,9 +88,7 @@ E.g.
 <nowiki>###ORDER_TRACKING_NO###</nowiki>
 
 === Article ===
-
  ###ARTICLE_<fieldname>###
-
 see product
 
 === Category ===

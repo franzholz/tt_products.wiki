@@ -73,8 +73,8 @@ Pay attention that the following markers only work inside of a SINGLE view subpa
 subpart marker borders.
 
 === Product ===
- ###PRODUCT_<fieldname>###
-<fieldname> is the name of the database table field in capital letters.
+ <nowiki>###PRODUCT_<fieldname>###</nowiki>
+<nowiki><fieldname></nowiki> is the name of the database table field in capital letters.
 see image, price
 
 Use this marker scheme also for articles "ARTICLE", categories "CATEGORY", front end users "FEUSER" and orders "ORDER".
@@ -88,24 +88,25 @@ E.g.
 <nowiki>###ORDER_TRACKING_NO###</nowiki>
 
 === Article ===
- ###ARTICLE_<fieldname>###
+ <nowiki>###ARTICLE_<fieldname>###</nowiki>
+
 see product
 
 === Category ===
 
- ###CATEGORY_<fieldname>###
+ <nowiki>###CATEGORY_<fieldname>###</nowiki>
 
 see product
 
 === Front End User / Order Address ===
- ###FEUSER_<fieldname>###
+ <nowiki>###FEUSER_<fieldname>###</nowiki>
 see product
 
-###FEUSER_TOTAL_DISCOUNT###: (v 3.0.0)
+ <nowiki>###FEUSER_TOTAL_DISCOUNT###</nowiki>: (v 3.0.0)
 The discount assigned to a front end user or to one of his front end user groups. No other discounts are included here. The former marker ###FE_USER_TT_PRODUCTS_DISCOUNT### is deprecated.
 
 === Order ===
- ###ORDER_<fieldname>###
+ <nowiki>###ORDER_<fieldname>###</nowiki>
 see product
 
 In the basket view you have reduced number of markers:

@@ -88,7 +88,7 @@ E.g.
 <nowiki>###ORDER_TRACKING_NO###</nowiki>
 
 === Article ===
- ###ARTICLE_<fieldname>###
+ <nowiki>####ARTICLE_<fieldname>###</nowiki>
 
 see product
 

@@ -89,10 +89,12 @@ E.g.
 
 === Article ===
  ###ARTICLE_<fieldname>###
+
 see product
 
 === Category ===
  ###CATEGORY_<fieldname>###
+
 see product
 
 === Front End User / Order Address ===

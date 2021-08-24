@@ -88,11 +88,13 @@ E.g.
 <nowiki>###ORDER_TRACKING_NO###</nowiki>
 
 === Article ===
- <nowiki>####ARTICLE_<fieldname>###</nowiki>
+
+ ###ARTICLE_<fieldname>###
 
 see product
 
 === Category ===
+
  ###CATEGORY_<fieldname>###
 
 see product

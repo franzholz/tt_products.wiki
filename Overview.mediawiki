@@ -238,7 +238,7 @@ Configure the slug extension:
 
 example Yaml file for the routing enhancer with tt_products support:
 
-[https://github.com/franzholz/tt_products/blob/master/Resources/Example/config.yaml  routing enhancer for tt_products]]
+[https://github.com/franzholz/tt_products/blob/master/Resources/Example/config.yaml  routing enhancer for tt_products]
 
 
 = Wishlist  =

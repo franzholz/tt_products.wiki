@@ -203,7 +203,7 @@ If you have formerly used realurl and want to keep the already existing links, t
     SELECT CONCAT('UPDATE tt_products SET slug = "',value_alias,'" WHERE uid = ',tt_products.uid,';'), tt_products.uid, slug, value_alias FROM tt_products,tx_realurl_uniqalias WHERE tx_realurl_uniqalias.tablename = 'tt_products' AND tx_realurl_uniqalias.expire=0 AND tt_products.uid = tx_realurl_uniqalias.value_id
 
 Or here is an alternative php script:
-[[File:Migration-Routing-Enhancer.odt|thumb|PHP script which migrates from realurl to routing enhancer slug field]]
+[https://github.com/franzholz/addons_tt_products/blob/master/scripts/import_slug_realurl.php PHP script which migrates from realurl to routing enhancer slug field]
 
 
 == Upgrade scripts ==

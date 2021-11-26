@@ -82,6 +82,8 @@ The following extensions can be combined with tt_products to get more features.
   UIDstoreGroup = 2  ...  the UIDstore FE user must be a member of this comma separated list of group ids
 
 *patch10011 for a possibility to check the basket content and the shipping country in a TypoScript condition
+Use this for the case when the user enters his address data and after then the shipping price shall be shown. 
+There is no need of a country selection for the shipping price any more.
 *taxajax extension for dynamic changes of the output when clicking on the variant selector box
 *tcpdfbill_tt_products to automatically generate a PDF bill and send it with each order attached to the order confirmation email.
 *tsparser to have an enhanced constants editor which does not add many zero constants which are already existent by default.

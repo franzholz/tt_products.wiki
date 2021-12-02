@@ -32,7 +32,7 @@ You must set '''$GLOBALS['TYPO3_CONF_VARS']['FE']['enableRecordRegistration']=tr
 
 <br> 
 
-Features:
+= Features =
 
 *Graduated prices which can be entered individually for each product 
 *Multiple variants can be entered on the article side. 

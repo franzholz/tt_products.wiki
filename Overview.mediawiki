@@ -77,7 +77,7 @@ TER: <extension>tt_products</extension>
 
 You will find the tt_products 2.9.5 sources (and all older versions) with the Extension Manager. The official sources with small corrections (maybe not working) are downloadable from [https://github.com/franzholz/tt_products Github tt_products] .
 
- '''git pull https://github.com/franzholz/tt_products'''
+ git pull https://github.com/franzholz/tt_products
 
 Only the latest code of the master of a version specific branch may be uploaded into TER. <br> See the tt_products manual for upgrade steps from previous versions of tt_products.<br>
 
@@ -151,21 +151,21 @@ documentation@2007-04-21 - available since version 2.5.2:
 
 You define the method in an extra class: 
 
-<php>class tx_ttproducts_markeradd {
-   function addGlobalMarkers(&$markerArray)     {
-     $markerArray['###EXT_PRODUCT_YOURNEWMARKER###'] = 'YOURNEWMARKER-content';
-     return;
-   }
-}
+    class tx_ttproducts_markeradd {
+        function addGlobalMarkers(&$markerArray)     {
+            $markerArray['###EXT_PRODUCT_YOURNEWMARKER###'] = 'YOURNEWMARKER-content';
+            return;
+        }
+    }
 
-if (defined('TYPO3_MODE') && $TYPO3_CONF_VARS[TYPO3_MODE]['XCLASS']['ext/YOUREXTENSIONKEY/marker/class.tx_ttproducts_markeradd.php']) {
-  include_once($TYPO3_CONF_VARS[TYPO3_MODE]['XCLASS']['ext/YOUREXTENSIONKEY/marker/class.tx_ttproducts_markeradd.php']);
-}
+    if (defined('TYPO3_MODE') && $TYPO3_CONF_VARS[TYPO3_MODE]['XCLASS']['ext/YOUREXTENSIONKEY/marker/class.tx_ttproducts_markeradd.php']) {
+        include_once($TYPO3_CONF_VARS[TYPO3_MODE]['XCLASS']['ext/YOUREXTENSIONKEY/marker/class.tx_ttproducts_markeradd.php']);
+    }
 
-if (defined('TYPO3_MODE')) {
-  $TYPO3_CONF_VARS['EXTCONF'][TT_PRODUCTS_EXTkey]['addGlobalMarkers'][] =
-    'EXT:ext/YOUREXTENSIONKEY/marker/class.tx_ttproducts_markeradd.php:&tx_ttproducts_markeradd';
-}</php> 
+    if (defined('TYPO3_MODE')) {
+        $TYPO3_CONF_VARS['EXTCONF'][TT_PRODUCTS_EXTkey]['addGlobalMarkers'][] =
+        'EXT:ext/YOUREXTENSIONKEY/marker/class.tx_ttproducts_markeradd.php:&tx_ttproducts_markeradd';
+    }
 
 and load it in the main class class.tx_ttproducts_pi1 using '''require_once'''.
 

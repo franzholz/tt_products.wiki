@@ -69,7 +69,7 @@ You are welcome to join the team to implement your features of tt_products. (see
 
 = Translations =
 
-Please contribute translations at https://crowdin.com/translate/typo3-extension-ttproducts .
+Please contribute translations at https://crowdin.com/translate/typo3-extension-ttproducts . The texts in other languages than English can be downloaded from there.
 
 = Download  =
 

@@ -1,1 +1,1 @@
-Shop System Extension for TYPO3. This TYPO3 extension has started as a PHP class shipped with TYPO3 3.0 in 2002. In 2004 it has become an external TYPO3 extension.
+Shop System Extension for TYPO3. It has started as a single PHP class shipped with TYPO3 3.0 in 2002. Later it has been rewritten as a system extension. In 2004 it has become a custom TYPO3 extension.

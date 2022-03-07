@@ -192,7 +192,7 @@ Or here is an alternative php script:
 
 == Upgrade scripts ==
 
-Use the tt_products upgrade scripts in the Install Tool if necessary. Before TYPO3 9 you must do everything by yourself using phpMyAdmin or another database tool. 
+Use the tt_products upgrade scripts in the Install Tool if necessary. Before TYPO3 9 you must do everything manually by yourself using a database tool like phpMyAdmin. Since TYPO3 10 you can use the upgrade wizards in the Install Tool.
 
 # Upgrade the products to articles relations if you change the articleMode from 0 to 1 or 2 in the Extension Manager. useArticles must be changed too.
 # If you use the graduated tables then you must once change the renamed fields of table tt_products_mm_graduated_price. Rename product_uid into uid_local, rename graduated_price_uid into uid_foreign, rename productsort into sorting, rename graduatedsort into sorting_foreign

@@ -1,0 +1,8 @@
+How to deal with the following error messages:
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+- No Content Object definition found at TypoScript object path "tt_content.list.20.5"
+    - (1/1) #1540246570 TYPO3Fluid\Fluid\Core\ViewHelper\Exception
+    - You must activate the extension tt_products in the Extension Manager or by Composer.
+
+

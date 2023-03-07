@@ -178,7 +178,7 @@ and load it in the main class class.tx_ttproducts_pi1 using '''require_once'''.
 
 You can use the hook at function getItemMarkerArray in model/class.tx_ttproducts_article_base.php to add markers on a product/article base. 
 
-= Migration to TYPO3 9.5 =
+= Migration to TYPO3 9.5 and later =
 
 == Speaking Url ==
 
@@ -196,7 +196,9 @@ Use the tt_products upgrade scripts in the Install Tool if necessary. Before TYP
 
 # Upgrade the products to articles relations if you change the articleMode from 0 to 1 or 2 in the Extension Manager. useArticles must be changed too.
 # If you use the graduated tables then you must once change the renamed fields of table tt_products_mm_graduated_price. Rename product_uid into uid_local, rename graduated_price_uid into uid_foreign, rename productsort into sorting, rename graduatedsort into sorting_foreign
-# The order to product relation fields of table sys_products_orders_mm_tt_products have been changed. Rename sys_products_orders_uid into uid_local, rename tt_products_uid into uid_foreign .
+# The order to product relation fields of table sys_products_orders_mm_tt_products have been changed. Check if this is necessary in your case. If yes then rename sys_products_orders_uid into uid_local, rename tt_products_uid into uid_foreign .
+# Upgrade the images into FAL images.
+# Upgrade the datasheets into FAL datasheets.
 
 = Speaking Url =
 

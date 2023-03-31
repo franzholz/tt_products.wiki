@@ -1,5 +1,5 @@
-How to deal with the following error messages:
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+How to deal with the following error or debug messages:
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 - No Content Object definition found at TypoScript object path "tt_content.list.20.5"
     - (1/1) #1540246570 TYPO3Fluid\Fluid\Core\ViewHelper\Exception
@@ -10,3 +10,23 @@ How to deal with the following error messages:
     - E.g. sql-mode="STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION"
     - see https://dev.mysql.com/doc/refman/5.7/en/sql-mode.html 
 
+- It looks like the character set "utf8" is not used for this connection even though it is configured as connection charset. The charset "utf8mb3" is used instead of it. This TYPO3 installation is using the $GLOBALS['TYPO3_CONF_VARS']['DB']['Connections']['Default']['charset'] property with the following value: "utf8". Please make sure to configure your utft8 charset variant "utf8mb3" 
+    - You must edit the file LocalConfiguration.php under typo3conf and change the connection charset.
+
+..  code-block:: php
+
+    'DB' => [
+        'Connections' => [
+            'Default' => [
+                'charset' => 'utf8mb3',
+                'dbname' => 'mydatabase',
+                'driver' => 'mysqli',
+                'host' => 'localhost',
+                'password' => 'mypassword',
+                'port' => 3306,
+                'user' => 'myuser',
+            ],
+        ],
+        'extTablesDefinitionScript' => 'extTables.php',
+    ],
+    

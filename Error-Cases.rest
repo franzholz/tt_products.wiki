@@ -18,13 +18,17 @@ How to deal with the following error or debug messages:
     'DB' => [
         'Connections' => [
             'Default' => [
-                'charset' => 'utf8mb3',
-                'dbname' => 'mydatabase',
-                'driver' => 'mysqli',
                 'host' => 'localhost',
-                'password' => 'mypassword',
                 'port' => 3306,
+                'driver' => 'mysqli',
+                'dbname' => 'mydatabase',
+                'charset' => 'utf8mb4',
+                'tableoptions' => [
+                    'charset' => 'utf8mb4',
+                    'collate' => 'utf8mb4_unicode_ci',
+                ],
                 'user' => 'myuser',
+                'password' => 'mypassword',
             ],
         ],
         'extTablesDefinitionScript' => 'extTables.php',

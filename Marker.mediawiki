@@ -553,27 +553,29 @@ All subpart markers are in capital letters. For articles use the form ###ARTICLE
 
 <nowiki>###PRODUCT_<FIELD NAME>_<CONDITION 2 CHARACTERS>_<VALUE>###
 </nowiki>
+
 ** Field name: name of the field in the table tt_products
 ** Condition: The Javascript 2 character condition.
-see the Javascript conditional operators, e.g. http://de.wikipedia.org/wiki/Vergleichsoperator :
+see the Javascript conditional operators, e.g. https://de.wikipedia.org/wiki/Vergleichsoperator :
 
- 'EQ' => '==', 'NE' => '!=', 'LT' => '<', 'LE' => '<=', 'GT' => '>', 'GE' => '>='
+   'EQ' => '==', 'NE' => '!=', 'LT' => '<', 'LE' => '<=', 'GT' => '>', 'GE' => '>='
 
 ** Value: integer value for comparision
 
-** Example:
+*** Example:
+
 <nowiki>
-<!-- ###PRODUCT_OFFER_EQ_1### begin -->
-  *** AKTION ***
-  *** Offer ***
-<!-- ###PRODUCT_OFFER_EQ_1### end -->
+  <!-- ###PRODUCT_OFFER_EQ_1### begin -->
+   *** AKTION ***
+   *** Offer ***
+  <!-- ###PRODUCT_OFFER_EQ_1### end -->
 </nowiki>
 
 <nowiki>
-<!-- ###PRODUCT_INSTOCK_EQ_0### begin -->
-  Nicht mehr auf Lager!
-  Is not on stock.
-<!-- ###PRODUCT_INSTOCK_EQ_0### end -->
+  <!-- ###PRODUCT_INSTOCK_EQ_0### begin -->
+    Nicht mehr auf Lager!
+    Is not on stock.
+  <!-- ###PRODUCT_INSTOCK_EQ_0### end -->
 </nowiki>
 
 <nowiki>
@@ -618,6 +620,7 @@ see the Javascript conditional operators, e.g. http://de.wikipedia.org/wiki/Verg
 ** Field name: name of the field in the table tt_products which has a relation to another table.
 
 ** Example:
+
 <nowiki>
 <!-- ###PRODUCT_HAS_NO_DOWNLOAD_UID### begin -->
   *** No downloads are assigned to this product. ***
@@ -629,6 +632,7 @@ see the Javascript conditional operators, e.g. http://de.wikipedia.org/wiki/Verg
 
 <nowiki>###PRODUCT_<FIELD NAME>_EMPTY###
 </nowiki>
+
 ** Field name: name of the field in the table tt_products.
 
 ** Example:
@@ -641,15 +645,16 @@ see the Javascript conditional operators, e.g. http://de.wikipedia.org/wiki/Verg
 
 * Not empty (v2.12.0)
 
-<nowiki>###PRODUCT_<FIELD NAME>_NOT_EMPTY###
+<nowiki>
+  ###PRODUCT_<FIELD NAME>_NOT_EMPTY###
 </nowiki>
 ** Field name: name of the field in the table tt_products.
 
 ** Example:
 <nowiki>
-<!-- ###PRODUCT_NOTE_NOT_EMPTY### begin -->
+ <!-- ###PRODUCT_NOTE_NOT_EMPTY### begin -->
   *** This product has a description. ***
-<!-- ###PRODUCT_NOTE_NOT_EMPTY end -->
+ <!-- ###PRODUCT_NOTE_NOT_EMPTY end -->
 </nowiki>
 
 

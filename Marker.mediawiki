@@ -547,7 +547,9 @@ A subpart marker has the following format
 
 === Product, Article and Front End User ===
 This can be the item part inside of the list view or single view.
-All subpart markers are in capital letters. For articles use the form ###ARTICLE_...###  instead of ###PRODUCT_...### and for the current front end user (only tt_products >= 2.12.0) the prefix is FEUSER which results in ###FEUSER_...### .
+All subpart markers are in capital letters. For articles use the form <nowiki>###ARTICLE_...###</nowiki>  instead of <nowiki>###PRODUCT_...###</nowiki> and for the current front end user (only tt_products >= 2.12.0) the prefix is FEUSER which results in <nowiki>###FEUSER_...###</nowiki> .
+
+
 
 * Conditional subpart marker
 
@@ -558,9 +560,11 @@ All subpart markers are in capital letters. For articles use the form ###ARTICLE
 ** Condition: The Javascript 2 character condition.
 see the Javascript conditional operators, e.g. https://de.wikipedia.org/wiki/Vergleichsoperator :
 
+<code>
    'EQ' => '==', 'NE' => '!=', 'LT' => '<', 'LE' => '<=', 'GT' => '>', 'GE' => '>='
+</code>
 
-** Value: integer value for comparision
+** Value: integer value for comparison
 
 *** Example:
 
@@ -569,7 +573,7 @@ see the Javascript conditional operators, e.g. https://de.wikipedia.org/wiki/Ver
    *** AKTION ***
    *** Offer ***
   <!-- ###PRODUCT_OFFER_EQ_1### end -->
-</code></nowiki>
+</nowiki></code>
 
 <nowiki>
   <!-- ###PRODUCT_INSTOCK_EQ_0### begin -->

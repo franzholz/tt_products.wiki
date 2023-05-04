@@ -564,12 +564,12 @@ see the Javascript conditional operators, e.g. https://de.wikipedia.org/wiki/Ver
 
 *** Example:
 
-<nowiki>
+<code><nowiki>
   <!-- ###PRODUCT_OFFER_EQ_1### begin -->
    *** AKTION ***
    *** Offer ***
   <!-- ###PRODUCT_OFFER_EQ_1### end -->
-</nowiki>
+</code></nowiki>
 
 <nowiki>
   <!-- ###PRODUCT_INSTOCK_EQ_0### begin -->

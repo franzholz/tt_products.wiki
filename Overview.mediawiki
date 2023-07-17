@@ -75,6 +75,16 @@ You must activate it in the file ''typo3conf/AdditionalConfiguration.php'' :
    <?php
    $GLOBALS['TYPO3_CONF_VARS']['SYS']['features']['betaTranslationServer'] = true;
 
+The tranlation feature from Crowdin is only partly implemented in TYPO3 11.5.
+You must download the translated files manually into your TYPO3 environment. 
+E.g download the files for German from:
+
+   https://crowdin.com/project/typo3-extension-ttproducts/de 
+
+and then copy them into in the same subfolder structure:
+
+   /var/www/html/typo3conf/l10n/de/tt_products/master/Resources/Private/Language/
+
 
 = Download  =
 

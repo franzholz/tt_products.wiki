@@ -10,6 +10,10 @@ How to deal with the following error or debug messages:
     - E.g. sql-mode="STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION"
     - see https://dev.mysql.com/doc/refman/5.7/en/sql-mode.html 
 
+Just insert this line into class.tx_ttproducts_main.php line 260:
+
+        $res = $GLOBALS['TYPO3_DB']->sql_query('SET SESSION sql_mode =\'TRADITIONAL\';');
+
 - It looks like the character set "utf8" is not used for this connection even though it is configured as connection charset. The charset "utf8mb3" is used instead of it. This TYPO3 installation is using the $GLOBALS['TYPO3_CONF_VARS']['DB']['Connections']['Default']['charset'] property with the following value: "utf8". Please make sure to configure your utft8 charset variant "utf8mb3" 
     - You must edit the file LocalConfiguration.php under typo3conf and change the connection charset.
 

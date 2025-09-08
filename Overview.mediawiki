@@ -10,14 +10,16 @@ The private version (3.2.2) is available only for sponsors.
 
 Info sites: <br> [https://ttproducts.de German tt_products.de site] <br> [[Tt products tutorial|tt products Tutorial]] 
 
-Books: <br> [http://www.fosdoc.de/downloads/OSP_typo3webshop.pdf Der TYPO3-Webshop]
-<br> [https://www.packtpub.com/design-build-feature-rich-online-store-using-typo3-4-2-e-commerce/book TYPO3 4.2 E-Commerce] 
+Books: <br> [https://www.ttproducts.de/fileadmin/user_upload/home/OSP_typo3webshop.pdf Der TYPO3-Webshop]
+<br> [https://www.packtpub.com/en-us/product/typo3-42-e-commerce-9781847198532 TYPO3 4.2 E-Commerce] 
 
-Video: [http://www.youtube.com/watch?v=IQFDvgVJDXA adding & editing products with tt_products]
+Video: [https://www.youtube.com/watch?v=IQFDvgVJDXA adding & editing products with tt_products]
 
 [[User:Franzholz|Franz Holzinger]] is the maintainer of <extension>tt_products</extension> since version 2.0.0.
 
 = News  =
+
+2024: tt_products 3.5 supports TYPO3 13
 
 1st December 2021: The translations have been copied to the Crowdin Server at https://crowdin.com/translate/typo3-extension-ttproducts
 
@@ -38,14 +40,14 @@ You must set '''$GLOBALS['TYPO3_CONF_VARS']['FE']['enableRecordRegistration']=tr
 *Multiple variants can be entered on the article side. 
 *You can assign articles chosen from a group box to products . Each article can be assigned to more than one product even with an additional price. Support for IRRE.<br> 
 *Multi language text markers for the shop template (addons_tt_products) 
-*Demo shops at http://demo.ttproducts.de and http://www.ttproducts.net .
+*Demo shops " TODO .
 
-Send me any error messages per email or to the forum at http://jambage.com . <br>
+Send me any error messages per email or to the forum at https://jambage.com . <br>
 
 = Recommended extensions =
 
 The following extensions can be combined with tt_products to get more features.
-*mbi_products_categories to have many hiearchical categories for a product (see [http://www.ttproducts.de/tt_products_ext.html www.ttproducts.de])
+*mbi_products_categories to have many hiearchical categories for a product
 *transactor extension for payment gateways like PayPal, Saferpay and Concardis
 *agency extension for FE user registration
 *addons_tt_products extension for basket icons and example shop template files
@@ -296,8 +298,14 @@ what should be implemented in the next step.
 Here you can enter the URLs of the shops you have implemented with tt_products.<br>Please, keep the alphabetical sorting by the URLs.
 
 <br>
-[http://www.fernwege.de/einkauf/digitale-karten/index.html, Minishop modified list/put in basket]<br>[https://www.goldene-zeiten.info Goldene Zeiten Juweliere]<br>[http://www.kramski-putter.com, KRAMSKI Putter Golfausrüstung]<br> [http://www.lignoplant.com LignoPlant - Der Pflanzgutshop von Lignovis]<br>[http://www.nutcracker-house.com Traditionelle Weihnachtskunst aus dem Erzgebirge]<br> [http://www.qualitaetsstruempfe.de qualitaetsstruempfe.de]<br>
-[http://www.schimonski.de/ Schimonski's Kulturkaufhaus]<br> [http://www.sonnenschutzfolien-shop.de/ Shop für Sonnenschutzfolien]<br> [https://www.schmuckmuschel.de Silkes Schmuckmuschel]<br>[http://www.ttproducts.de tt_products shop]<br>  [http://www.weiblen.de/ Shop für den Orgelbau]<br>
+[https://www.goldene-zeiten.info Goldene Zeiten Juweliere]<br>
+[https://kramski-putter.com, KRAMSKI Putter Golfausrüstung]<br> 
+[https://www.lignoplant.com LignoPlant - Der Pflanzgutshop von Lignovis]<br>
+[https://www.leb-recht.de www.leb-recht.de]<br>
+[http://www.sonnenschutzfolien-shop.de/ Shop für Sonnenschutzfolien]<br> 
+[https://www.schmuckmuschel.de Silkes Schmuckmuschel]<br>
+[https://www.ttproducts.de tt_products shop]<br>  
+[https://www.weiblen.de/home Shop für den Orgelbau]<br>
 
 = TYPO3 Solutions =
 == The records are not shown ==

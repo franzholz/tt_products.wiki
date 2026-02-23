@@ -17,6 +17,8 @@ Video: [https://www.youtube.com/watch?v=IQFDvgVJDXA adding & editing products wi
 
 = News  =
 
+2026: Documentation is [https://docs.typo3.org/p/jambagecom/doc-tt-products/ online readable]. 
+
 2024: tt_products 3.5 supports TYPO3 13
 
 1st December 2021: The translations have been copied to the Crowdin Server at https://crowdin.com/translate/typo3-extension-ttproducts

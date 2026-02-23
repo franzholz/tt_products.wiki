@@ -5,10 +5,8 @@ The following page serves as a central point to discuss the addons and correctio
 The extension tt_products is Open Source. Every programmer is invited to contribute documentation or code snippets. This can also be done in a separate extension with additional features which is based on hooks of tt_products.
 Please do never create a fork!
 
-You can get the latest version of tt_products and a PayPal extension in the shop of [https://ttproducts.de ttproducts.de]. This sponsoring is needed to get the bugs fixed, questions answered and new features implemented and tested. This development work cannot continue without regularly received payments. This is a fundraising where the contributors and sponsors will get the code in advance. The currently developed extension code will be published on the TYPO3 TER under GPL as free after some months for the current public version.
-The private version (3.2.2) is available only for sponsors.
-
-Info sites: <br> [https://ttproducts.de German tt_products.de site] <br> [[Tt products tutorial|tt products Tutorial]] 
+You can get the latest version of tt_products and a PayPal extension in the shop of [https://ttproducts.de ttproducts.de]. This sponsoring is needed to get the bugs fixed, questions answered and new features implemented and tested. This is a fundraising where the contributors and sponsors will get the code in advance. The currently developed extension code will be published on the TYPO3 TER under GPL as free after some months for the current public version.
+The private version (3.5.2) is available only for sponsors.
 
 Books: <br> [https://www.ttproducts.de/fileadmin/user_upload/home/OSP_typo3webshop.pdf Der TYPO3-Webshop]
 <br> [https://www.packtpub.com/en-us/product/typo3-42-e-commerce-9781847198532 TYPO3 4.2 E-Commerce] 

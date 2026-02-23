@@ -17,7 +17,7 @@ Video: [https://www.youtube.com/watch?v=IQFDvgVJDXA adding & editing products wi
 
 = News  =
 
-2026: Documentation is [https://docs.typo3.org/p/jambagecom/doc-tt-products/ online readable]. 
+2026: Documentation is [https://docs.typo3.org/p/jambagecom/doc-tt-products/main/en-us/Index.html online readable at docs.typo3.org]. 
 
 2024: tt_products 3.5 supports TYPO3 13
 

@@ -2,7 +2,7 @@
 
 The following page serves as a central point to discuss the addons and corrections to tt_products. The general conversation is done on the multilingual (German, English, French, Italian) [https://jambage.com/kontakt/forum.html TYPO3 Forum]. You can report issues and raise pull requests also at [https://github.com/franzholz/tt_products/issues Github for tt_products] .
 
-The extension tt_products is Open Source. Every programmer is invited to contribute documentation or code snippets. This can also be done in a separate extension with additional features which is based on hooks of tt_products.
+The extension *tt_products* is Open Source. Every programmer is invited to contribute documentation or code snippets. This can also be done in a separate extension with additional features which is based on hooks of tt_products.
 Please do never create a fork!
 
 You can get the latest version of tt_products and a PayPal extension in the shop of [https://ttproducts.de ttproducts.de]. This sponsoring is needed to get the bugs fixed, questions answered and new features implemented and tested. This is a fundraising where the contributors and sponsors will get the code in advance. The currently developed extension code will be published on the TYPO3 TER under GPL as free after some months for the current public version.
@@ -19,7 +19,7 @@ Video: [https://www.youtube.com/watch?v=IQFDvgVJDXA adding & editing products wi
 
 2026: Documentation is [https://docs.typo3.org/p/jambagecom/doc-tt-products/main/en-us/Index.html online readable at docs.typo3.org]. 
 
-2024: tt_products 3.5 supports TYPO3 13
+2024: tt_products 3.5 supports TYPO3 13, 2.16.7 under TYPO3 12 only
 
 1st December 2021: The translations have been copied to the Crowdin Server at https://crowdin.com/translate/typo3-extension-ttproducts
 

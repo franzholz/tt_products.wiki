@@ -496,6 +496,16 @@ A subpart marker has the following format
 
 <nowiki>###ITEM_ADDRESS_MENU_TEMPLATE###</nowiki> (Adresses: menu)
 
+=== Withdrawal Button ===
+<nowiki>###WITHDRAWAL_TEMPLATE###</nowiki> (Orders: withdrawal)
+
+<nowiki>###WITHDRAWAL_START###</nowiki> (inner subpart)
+
+<nowiki>###WITHDRAWAL_CONFIRMATION_TEMPLATE###</nowiki> (withdrawal confirmation)
+
+<nowiki>###WITHDRAWAL_PROCESSING_TEMPLATE###</nowiki> (withdrawal processing)
+
+
 === Specials ===
 <nowiki>###BASKET_ORDERCONFIRMATION_NOSAVE_TEMPLATE###</nowiki>
 
